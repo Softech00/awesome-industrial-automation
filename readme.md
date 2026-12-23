@@ -1,4 +1,4 @@
-# Awesome Industrial Automation [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+## Awesome Industrial Automation [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > Open source software, protocols, standards and learning resources for industrial automation.
 
